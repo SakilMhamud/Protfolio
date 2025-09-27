@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakil Mhamud - Creative Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Sakil Mhamud</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Sakil Mhamud</span></h1>
+            <h2>Graphic Designer & Video Editor</h2>
+            <p>I create stunning visual stories and bring brands to life through creative design</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">View Portfolio</a>
+                <a href="#contact" class="btn secondary">Hire Me</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-image">
+                <!-- Option 1: Replace 'your-photo.jpg' with your actual photo file name -->
+                <img src="GHcEnIxa4AAIs7H_imresizer.jpg" alt="Sakil Mhamud" class="profile-photo">
+                <!-- Option 2: If no photo available, the placeholder icon will show -->
+                <div class="image-placeholder">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate creative professional specializing in graphic design and video editing.
+                        With a keen eye for detail and a love for storytelling, I transform ideas into 
+                        compelling visual experiences that captivate audiences.
+                    </p>
+                    <p>
+                        From brand identity design to promotional videos, I bring creativity and technical 
+                        expertise to every project. I believe great design isn't just about looking good – 
+                        it's about communicating effectively and creating emotional connections.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>25+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services & Skills</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Logo design, branding, print materials, digital graphics, and visual identity creation</p>
+                    <div class="service-tools">
+                        <span>Photoshop</span>
+                        <span>Illustrator</span>
+                        <span>InDesign</span>
+                        <span>Figma</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Editing</h3>
+                    <p>Promotional videos, social media content, motion graphics, and post-production</p>
+                    <div class="service-tools">
+                        <span>Premiere Pro</span>
+                        <span>After Effects</span>
+                        <span>Final Cut Pro</span>
+                        <span>DaVinci Resolve</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Motion Graphics</h3>
+                    <p>Animated logos, explainer videos, and dynamic visual effects</p>
+                    <div class="service-tools">
+                        <span>After Effects</span>
+                        <span>Cinema 4D</span>
+                        <span>Blender</span>
+                        <span>Lottie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Work</h2>
+            <div class="project-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+                <button class="filter-btn" data-filter="video">Video Editing</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="video">
+                    <div class="project-image video-container">
+                        <!-- Option 1: Local video file -->
+                        <video class="project-video" controls preload="metadata" muted>
+                            <source src="Promotion 4.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <!-- Option 2: YouTube embed (replace YOUR_VIDEO_ID with actual ID) -->
+                        <!-- <iframe class="youtube-video" src="https://www.youtube.com/embed/YOUR_VIDEO_ID?rel=0&showinfo=0" frameborder="0" allowfullscreen></iframe> -->
+                        <!-- Fallback placeholder -->
+                        <div class="image-placeholder video-fallback" style="display: none;">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn-icon" onclick="toggleVideo(event)">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                                <a href="Promotion 4.mp4" class="btn-icon" download>
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Promotional Video</h3>
+                        <p>High-energy promotional video for a fitness brand with motion graphics and dynamic transitions</p>
+                        <div class="project-tech">
+                            <span>Premiere Pro</span>
+                            <span>After Effects</span>
+                            <span>Audition</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="graphic">
+                    <div class="project-image">
+                        <!-- Project image - using your actual Social Media Campaign file -->
+                        <img src="Social Media Campaign.png" alt="Social Media Campaign" class="project-photo">
+                        <!-- Fallback placeholder if image doesn't load -->
+                        <div class="image-placeholder project-fallback">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="Social Media Campaign.png" class="btn-icon" target="_blank">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="Social Media Campaign.png" class="btn-icon" download>
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Social Media Campaign</h3>
+                        <p>Instagram and Facebook graphics for a fashion brand's summer collection launch</p>
+                        <div class="project-tech">
+                            <span>Photoshop</span>
+                            <span>Illustrator</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="video">
+                    <div class="project-image video-container">
+                        <!-- Social Media Video - replace 'social-media-video.mp4' with your actual video file -->
+                        <video class="project-video" controls preload="metadata" muted>
+                            <source src="social-media-video.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <!-- YouTube embed alternative -->
+                        <!-- <iframe class="youtube-video" src="https://www.youtube.com/embed/YOUR_SOCIAL_VIDEO_ID?rel=0&showinfo=0&autoplay=0" frameborder="0" allowfullscreen></iframe> -->
+                        <!-- Fallback placeholder -->
+                        <div class="image-placeholder video-fallback">
+                            <i class="fas fa-mobile-alt"></i>
+                            <p style="color: white; margin-top: 10px; font-size: 14px;">Social Media Video</p>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn-icon play-btn" onclick="toggleVideo(event)">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                                <a href="social-media-video.mp4" class="btn-icon" download>
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Social Media Video</h3>
+                        <p>Engaging short-form videos optimized for Instagram, TikTok, and Facebook with trending effects and music</p>
+                        <div class="project-tech">
+                            <span>Premiere Pro</span>
+                            <span>After Effects</span>
+                            <span>Instagram Reels</span>
+                            <span>TikTok</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's create something amazing together!</h3>
+                    <p>Ready to bring your vision to life? I'm here to help with all your design and video needs.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:sakilmhamud107@gmail.com?subject=Portfolio Inquiry" style="color: inherit; text-decoration: none;">
+                                <span>sakilmhamud107@gmail.com</span>
+                            </a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+8801315051464</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Mohammadpur,Dhaka,Bangladesh</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1HvPuMwkRs/?mibextid=wwXIfr" class="social-link" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/spark_1god?igsh=MTV1dHBkMzNoNWh3Mg%3D%3D&utm_source=qr" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/8801744547941" class="social-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" action="https://formspree.io/f/mwprvbkn" method="POST">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <!-- Hidden field to identify source -->
+                    <input type="hidden" name="_subject" value="New message from Portfolio Website">
+                    <button type="submit" class="btn primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sakil Mhamud. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
